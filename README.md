@@ -1,6 +1,8 @@
-# Nexus — Operations Coordinator (Assignment 2)
+# Nexus Ops Coordinator
 
-Three distinct LLM-powered agents that turn a meeting transcript and company rules into a reviewed action plan.
+An experiment with chaining three small LLM agents: paste in a meeting transcript plus a set of company rules, and get back a task plan that has been checked against the source text.
+
+It grew out of [nexus-ai](https://github.com/Rishabhkd-28/nexus-ai); I wanted to try the same idea on a harder problem, where the model has to avoid inventing facts.
 
 ## Architecture
 
